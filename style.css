@@ -1,0 +1,118 @@
+/* ==========================================================================
+   VÁRIAVEIS ATIVIDADES DE ESTILIZAÇÃO DE FORMULÁRIOS
+   ========================================================================== */
+
+:root {
+    --cor-focus: #3498db;
+    --cor-sombra-focus: rgba(52, 152, 219, 0.15);
+    --cor-invalido: #e74c3c;
+    --cor-sombra-invalido: rgba(231, 76, 60, 0.15);
+    --cor-valido: #2ecc71;
+    --cor-sombra-valido: rgba(46, 204, 113, 0.15);
+    --cor-texto-placeholder: #95a5a6;
+    --icone-invalido: "❌";
+    --icone-valido: "✅";
+    --cor-botao: #3498db;
+    --cor-botao-hover: #2980b9;
+    --cor-sombra-botao: rgba(52, 152, 219, 0.25);
+}
+
+
+/* ==========================================================================
+   RESET E ESTRUTURA BÁSICA
+   ========================================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f4f8; /* Azul muito claro e suave */
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container-form {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 450px;
+    padding: 40px 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+}
+
+.form-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.form-header h1 {
+    font-size: 1.8em;
+    color: #2c3e50;
+    margin-bottom: 5px;
+}
+
+.form-header p {
+    font-size: 0.9em;
+    color: #7f8c8d;
+}
+
+.grupo-campo {
+    margin-bottom: 25px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    font-size: 0.9em;
+    color: #34495e;
+}
+
+/* O wrapper nos ajuda a posicionar o ícone absolutamente dentro do campo */
+.input-wrapper {
+    position: relative; 
+}
+
+input {
+    width: 100%;
+    padding: 14px 40px 14px 15px; /* Padding extra na direita para o ícone */
+    border: 2px solid #e0e6ed;
+    border-radius: 8px;
+    font-size: 1em;
+    color: #2c3e50;
+    background-color: #f8fafc;
+}
+
+
+/* Posicionamento do Ícone dentro da caixa de texto */
+.icone-validacao {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 1.2em;
+    pointer-events: none; /* O clique "passa" pelo ícone e atinge o input */
+}
+
+
+button {
+    width: 100%;
+    padding: 16px;
+    background-color: var(--cor-botao);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    margin-top: 10px;
+}
+
